@@ -115,6 +115,7 @@ A kata, or code kata, is defined as an exercise in programming which helps hone 
   - [Docker Katas](https://github.com/eficode-academy/docker-katas)
   - [SupermarketReceipt Refactoring Kata](https://github.com/emilybache/SupermarketReceipt-Refactoring-Kata)
   - [SQL-exercise](https://github.com/XD-DENG/SQL-exercise)
+  - [Without Rope: write and debug small JavaScript functions without AI](https://withoutrope.com/baseline/coding)
   
 ## Contribution
   
